@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rajiv-le%C3%B3n-hoepp-3256a438">
+  <a href="https://www.linkedin.com/in/rajiv-leon-hoepp">
     <img src="https://img.shields.io/badge/LinkedIn-Rajiv%20Le%C3%B3n-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:rajiv.leon@gmail.com">
@@ -79,5 +79,5 @@
 ---
 
 ### Let's Connect
-- **LinkedIn:** [linkedin.com/in/rajiv-león-hoepp-3256a438](https://www.linkedin.com/in/rajiv-le%C3%B3n-hoepp-3256a438)
+- **LinkedIn:** [linkedin.com/in/rajiv-leon-hoepp](https://www.linkedin.com/in/rajiv-leon-hoepp)
 - **Email:** [rajiv.leon@gmail.com](mailto:rajiv.leon@gmail.com)
